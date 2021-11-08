@@ -9,3 +9,9 @@ La documentación ha sido agregada y creada en nuestras diferentes reuniones de 
 * Rubén Fernández Cámara
 * Francisco Miguel Ruiz Moyano
 ## ¿Qué encontraras en esta wiki?
+### 1. Diario de grupo
+### 2. Actas de reunión
+### 3. Planificación PUD
+### 4. Proceso unificado de desarrollo
+#### iteración x
+
