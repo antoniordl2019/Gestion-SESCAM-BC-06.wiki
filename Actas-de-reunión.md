@@ -6,6 +6,13 @@ Todos
 
 Primera reunión de equipo donde hemos estado sacando los casos de uso y asignando las prioridades
 
+ **8/11/2021**
+
+*ASISTENTES*
+Antonio Rodriguez
+
+Decidí individualmente crear la estructura de la wiki con sus respectivas páginas y dejar organizada la pagina Home etc....
+
 
 **14/11/21**
 
