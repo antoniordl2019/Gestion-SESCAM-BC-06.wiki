@@ -1,3 +1,11 @@
+ 8/11/2021
+
+**ASISTENTES**
+Todos
+
+Primera reunión de equipo donde hemos estado sacando los casos de uso y asignando las prioridades
+
+
 14/11/21
 
 **ASISTENTES**
