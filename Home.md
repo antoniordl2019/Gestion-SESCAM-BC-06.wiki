@@ -33,7 +33,7 @@ En este apartado 4, podemos encontrar una explicación de la distintas iteracion
 ### [5. Gestión de configuración](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/5.-Gesti%C3%B3n-de-configuraci%C3%B3n)
 En este otro apartado, se explican criterios y cuestiones relacionadas y decididas con respecto a la Gestión de Configuración, como son  Herramientas usadas como Git, el criterio al hacer el Branching, la arquitectura de Maven y la Gestión de Liberaciones en versiones finales.
 
-### [6. Calidad del Producto y Procesos Software](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Calidad-del-Producto-y-Procesos-Software)
+### [6. Calidad del Producto y Procesos Software](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/6.-Calidad-del-Producto-y-Procesos-Software)
 Según la norma ISO 25010 de Gestión o Control de Calidad del Producto y Procesos Software, explicamos lo desarrollado en el trabajo.
 
 ### [Anexo A. Manual de usuario](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Anexo-A.-Manual-de-usuario)
