@@ -10,10 +10,10 @@ La documentación del proyecto será visible gracias a distintos vínculos de hi
 * Rubén Fernández Cámara
 * Francisco Miguel Ruiz Moyano
 ## ¿Qué encontraras en esta wiki?
-### 1. [Diario de grupo](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Diario-de-grupo)
+### 1. [Diario de grupo](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/1.-Diario-de-grupo)
 En este apartado nos dedicaremos a explicar y anotar cualquier acontecimiento relevante de nuestro proyecto que permitirá al lector hacer un seguimiento del mismo.
 
-### 2. [Actas de reunión](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Actas-de-reuni%C3%B3n)
+### 2. [Actas de reunión](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/2.-Actas-de-reuni%C3%B3n)
 En este apartado encontramos todas las actas de todas las reuniones que hemos tenido como equipo para planificarnos y asignarnos tarea.
 
 ### 3. [Planificación PUD](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Planificaci%C3%B3n-PUD)
