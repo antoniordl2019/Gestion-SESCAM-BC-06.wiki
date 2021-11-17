@@ -16,7 +16,7 @@ En este apartado nos dedicaremos a explicar y anotar cualquier acontecimiento re
 ### 2. [Actas de reunión](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/2.-Actas-de-reuni%C3%B3n)
 En este apartado encontramos todas las actas de todas las reuniones que hemos tenido como equipo para planificarnos y asignarnos tarea.
 
-### 3. [Planificación PUD](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Planificaci%C3%B3n-PUD)
+### 3. [Planificación PUD](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/3.-Planificaci%C3%B3n-PUD)
 En este apartado contaremos como nos organizamos para ponernos de acuerdo con respecto a la planificación PUD del proyecto, los distintos cambios que hicimos en dicha planificación hasta llegar a la que nos parecía mas adecuada desde el inicio hasta el fin.
 
 ### 4. Proceso unificado de desarrollo
