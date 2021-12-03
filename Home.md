@@ -26,7 +26,7 @@ En este apartado 4, podemos encontrar una explicación de la distintas iteracion
 
 #### [4.2 Iteración 2: realizar calendario de vacunación](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.2-Iteraci%C3%B3n-2:-realizar-calendario-de-vacunaci%C3%B3n)
 
-#### [4.3 Iteración 3: listar enfermedades y actualizar listado de compañía](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.3-Iteraci%C3%B3n-3:-listar-enfermedades-y-actualizar-listado-de-compa%C3%B1%C3%ADa)
+#### [4.3 Iteración 3: listar enfermedades y actualizar listado de compaña](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.3-Iteraci%C3%B3n-3:-listar-enfermedades-y-actualizar-listado-de-compa%C3%B1%C3%ADa)
 
 #### [4.4 Iteración 4: realizar estadísticas](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.4-Iteraci%C3%B3n-4:-realizar-estad%C3%ADsticas)
 
