@@ -30,10 +30,14 @@ En este apartado 4, podemos encontrar una explicación de la distintas iteracion
 
 #### [4.4 Iteración 4: realizar estadísticas](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.4-Iteraci%C3%B3n-4:-realizar-estad%C3%ADsticas)
 
-### [5. Gestión de configuración](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/5.-Gesti%C3%B3n-de-configuraci%C3%B3n)
+### 5.3 Ejercicio 3 del Segundo Trabajo teórico
+Pulsar [aquí](https://github.com/AdrianMG00/ISO2-2021-Testing-P3) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 3 
+
+
+### [6. Gestión de configuración](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/5.-Gesti%C3%B3n-de-configuraci%C3%B3n)
 En este otro apartado, se explican criterios y cuestiones relacionadas y decididas con respecto a la Gestión de Configuración, como son  Herramientas usadas como Git, el criterio al hacer el Branching, la arquitectura de Maven y la Gestión de Liberaciones en versiones finales.
 
-### [6. Calidad del Producto y Procesos Software](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/6.-Calidad-del-Producto-y-Procesos-Software)
+### [7. Calidad del Producto y Procesos Software](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/6.-Calidad-del-Producto-y-Procesos-Software)
 Según la norma ISO 25010 de Gestión o Control de Calidad del Producto y Procesos Software, explicamos lo desarrollado en el trabajo.
 
 ### [Anexo A. Manual de usuario](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/Anexo-A.-Manual-de-usuario)
