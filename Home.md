@@ -30,8 +30,11 @@ En este apartado 4, podemos encontrar una explicación de la distintas iteracion
 
 #### [4.4 Iteración 4: realizar estadísticas](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/4.4-Iteraci%C3%B3n-4:-realizar-estad%C3%ADsticas)
 
+  ### 5.1 Ejercicio 1 del segundo trabajo teórico
+Pulsar [aqui](https://github.com/rubafdez11/ISO2-2021-Testing-P1.git) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 1
+
   ### 5.2 Ejercicio 2 del segundo trabajo teórico
-Pulsar [aqui](https://github.com/antoniordl2019/SegundoProblema) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 3 
+Pulsar [aqui](https://github.com/antoniordl2019/SegundoProblema) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 2
 
 ### 5.3 Ejercicio 3 del Segundo Trabajo teórico
 Pulsar [aquí](https://github.com/AdrianMG00/ISO2-2021-Testing-P3) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 3 
