@@ -33,6 +33,8 @@ En este apartado 4, podemos encontrar una explicación de la distintas iteracion
 ### 5.3 Ejercicio 3 del Segundo Trabajo teórico
 Pulsar [aquí](https://github.com/AdrianMG00/ISO2-2021-Testing-P3) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 3 
 
+### 5.2 Ejercicio 2 del segundo trabajo teórico
+Pulsar [aqui](https://github.com/antoniordl2019/SegundoProblema) para acceder al repositorio que contiene los informes generados a partir de Maven del ejercicio 3 
 
 ### [6. Gestión de configuración](https://github.com/antoniordl2019/Gestion-SESCAM-BC-06/wiki/5.-Gesti%C3%B3n-de-configuraci%C3%B3n)
 En este otro apartado, se explican criterios y cuestiones relacionadas y decididas con respecto a la Gestión de Configuración, como son  Herramientas usadas como Git, el criterio al hacer el Branching, la arquitectura de Maven y la Gestión de Liberaciones en versiones finales.
